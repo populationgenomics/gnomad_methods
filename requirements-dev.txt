@@ -16,10 +16,12 @@ click==8.1.7
     # via black
 dill==0.3.7
     # via pylint
-distlib==0.3.7
+distlib==0.4.5
     # via virtualenv
-filelock==3.13.1
-    # via virtualenv
+filelock==4.7.0
+    # via
+    #   python-discovery
+    #   virtualenv
 identify==2.5.31
     # via pre-commit
 iniconfig==2.0.0
@@ -34,13 +36,14 @@ mypy-extensions==1.0.0
     # via black
 nodeenv==1.8.0
     # via pre-commit
-packaging==23.2
+packaging==26.4
     # via
     #   black
     #   pytest
+    #   virtualenv
 pathspec==0.11.2
     # via black
-platformdirs==3.11.0
+platformdirs==4.16.0
     # via
     #   black
     #   pylint
@@ -57,13 +60,15 @@ pylint==3.0.2
     # via -r requirements-dev.in
 pytest==7.4.3
     # via -r requirements-dev.in
+python-discovery==1.9.15
+    # via virtualenv
 pyyaml==6.0.1
     # via pre-commit
 snowballstemmer==2.2.0
     # via pydocstyle
 tomlkit==0.12.1
     # via pylint
-virtualenv==20.24.6
+virtualenv==21.14.13
     # via pre-commit
 
 # The following packages are considered to be unsafe in a requirements file:
