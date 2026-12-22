@@ -45,7 +45,7 @@ platformdirs==3.11.0
     #   black
     #   pylint
     #   virtualenv
-pluggy==1.3.0
+pluggy==1.7.0
     # via pytest
 pre-commit==3.5.0
     # via -r requirements-dev.in
@@ -53,9 +53,11 @@ pycodestyle==2.11.1
     # via autopep8
 pydocstyle==6.3.0
     # via -r requirements-dev.in
+pygments==2.21.0
+    # via pytest
 pylint==3.0.2
     # via -r requirements-dev.in
-pytest==7.4.3
+pytest==9.0.3
     # via -r requirements-dev.in
 pyyaml==6.0.1
     # via pre-commit
